@@ -1,0 +1,1206 @@
+{
+ "title": "Daily health brief",
+ "date": "Thu 14 May 2026",
+ "health": {
+  "today": [
+   {
+    "kind": "train",
+    "icon": "run",
+    "label": "Train today",
+    "action": "Easy run",
+    "tags": [
+     "40 min",
+     "Under 132 bpm"
+    ],
+    "why": "2 of 3 runs done"
+   },
+   {
+    "kind": "sleep",
+    "icon": "moon",
+    "label": "Sleep tonight",
+    "action": "In bed by 23:30",
+    "tags": [
+     "8 h night"
+    ],
+    "why": "2.6 h short this week"
+   }
+  ],
+  "next": {
+   "title": "Coming week",
+   "items": [
+    {
+     "kind": "fixed",
+     "icon": "run",
+     "when": "Sat 16",
+     "tag": "Fixed",
+     "action": "Long run",
+     "tags": [
+      "12 km",
+      "Easy pace"
+     ]
+    },
+    {
+     "kind": "flex",
+     "icon": "dumbbell",
+     "when": "Mon to Thu",
+     "tag": "Flexible",
+     "action": "Strength class",
+     "tags": [
+      "45 min"
+     ]
+    },
+    {
+     "kind": "flex",
+     "icon": "run",
+     "when": "Mon to Thu",
+     "tag": "Flexible",
+     "action": "Easy run",
+     "tags": [
+      "40 min",
+      "Under 132 bpm"
+     ]
+    },
+    {
+     "kind": "flex",
+     "icon": "run",
+     "when": "Mon to Thu",
+     "tag": "Flexible",
+     "action": "Steady run",
+     "tags": [
+      "6 to 8 km",
+      "Under 160 bpm"
+     ]
+    },
+    {
+     "kind": "flex",
+     "icon": "ball",
+     "when": "Any day",
+     "tag": "Optional",
+     "action": "Sport",
+     "tags": [
+      "Any sport you like"
+     ]
+    }
+   ],
+   "foot": "**3 runs + 1 strength by Sun 17**, 1 run to go"
+  },
+  "cards": [
+   {
+    "icon": "zzz",
+    "label": "Sleep score",
+    "status": "warn",
+    "value": 75.4,
+    "target": 100,
+    "ringText": "75",
+    "ringSub": "7 nights",
+    "last": {
+     "label": "Last night",
+     "value": "76",
+     "note": "average 75",
+     "status": "warn"
+    },
+    "week": {
+     "label": "7 nights",
+     "value": "75",
+     "note": "80+ is good"
+    },
+    "detail": {
+     "viz": {
+      "type": "cols",
+      "target": 80,
+      "crit": 60,
+      "flagMiss": true,
+      "hitLabel": "80 or more",
+      "missLabel": "60 to 79",
+      "critLabel": "Under 60",
+      "days": [
+       {
+        "d": "Thu",
+        "v": 78,
+        "label": "78"
+       },
+       {
+        "d": "Fri",
+        "v": 81,
+        "label": "81"
+       },
+       {
+        "d": "Sat",
+        "v": 74,
+        "label": "74"
+       },
+       {
+        "d": "Sun",
+        "v": 66,
+        "label": "66"
+       },
+       {
+        "d": "Mon",
+        "v": 70,
+        "label": "70"
+       },
+       {
+        "d": "Tue",
+        "v": 83,
+        "label": "83"
+       },
+       {
+        "d": "Wed",
+        "v": 76,
+        "label": "76"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "icon": "moon",
+    "label": "Sleep time",
+    "status": "warn",
+    "value": 6.63,
+    "target": 7,
+    "last": {
+     "label": "Last night",
+     "value": "6.6 h",
+     "note": "00:48 to 07:24",
+     "status": "warn"
+    },
+    "week": {
+     "label": "7 nights",
+     "value": "6.6 h",
+     "note": "target 7 h"
+    },
+    "detail": {
+     "viz": {
+      "type": "cols",
+      "target": 7,
+      "flagMiss": true,
+      "hitLabel": "7 h or more",
+      "missLabel": "Under 7 h",
+      "days": [
+       {
+        "d": "Thu",
+        "v": 6.9,
+        "label": "6.9"
+       },
+       {
+        "d": "Fri",
+        "v": 7.4,
+        "label": "7.4"
+       },
+       {
+        "d": "Sat",
+        "v": 6.5,
+        "label": "6.5"
+       },
+       {
+        "d": "Sun",
+        "v": 5.6,
+        "label": "5.6"
+       },
+       {
+        "d": "Mon",
+        "v": 6.1,
+        "label": "6.1"
+       },
+       {
+        "d": "Tue",
+        "v": 7.3,
+        "label": "7.3"
+       },
+       {
+        "d": "Wed",
+        "v": 6.6,
+        "label": "6.6"
+       }
+      ]
+     },
+     "stats": [
+      {
+       "label": "Avg bedtime",
+       "value": "00:50"
+      },
+      {
+       "label": "Avg wake",
+       "value": "07:36"
+      }
+     ]
+    },
+    "ringSub": "7 nights"
+   },
+   {
+    "icon": "steps",
+    "label": "Steps",
+    "status": "ok",
+    "value": 10500,
+    "target": 8000,
+    "last": {
+     "label": "Yesterday",
+     "value": "11,385",
+     "note": "target 8,000",
+     "status": "ok"
+    },
+    "week": {
+     "label": "7 days",
+     "value": "10,500",
+     "note": "a day"
+    },
+    "detail": {
+     "viz": {
+      "type": "cols",
+      "target": 8000,
+      "flagMiss": true,
+      "hitLabel": "8,000 or more",
+      "missLabel": "Under 8,000",
+      "days": [
+       {
+        "d": "Thu",
+        "v": 9420,
+        "label": "9k"
+       },
+       {
+        "d": "Fri",
+        "v": 12105,
+        "label": "12k"
+       },
+       {
+        "d": "Sat",
+        "v": 6310,
+        "label": "6k"
+       },
+       {
+        "d": "Sun",
+        "v": 15880,
+        "label": "16k"
+       },
+       {
+        "d": "Mon",
+        "v": 7240,
+        "label": "7k"
+       },
+       {
+        "d": "Tue",
+        "v": 10960,
+        "label": "11k"
+       },
+       {
+        "d": "Wed",
+        "v": 11385,
+        "label": "11k"
+       }
+      ]
+     }
+    },
+    "ringSub": "7 days"
+   },
+   {
+    "icon": "dumbbell",
+    "label": "Exercise sessions",
+    "status": "warn",
+    "value": 3,
+    "target": 4,
+    "last": {
+     "label": "Yesterday",
+     "value": "Run",
+     "note": "7.0 km in 41:18",
+     "status": "ok"
+    },
+    "week": {
+     "label": "This week",
+     "value": "3 of 4",
+     "note": "4 days left"
+    },
+    "detail": {
+     "viz": {
+      "type": "week",
+      "days": [
+       {
+        "d": "Mon",
+        "mark": "Run"
+       },
+       {
+        "d": "Tue",
+        "mark": "Str"
+       },
+       {
+        "d": "Wed",
+        "mark": "Run"
+       },
+       {
+        "d": "Thu",
+        "today": true
+       },
+       {
+        "d": "Fri"
+       },
+       {
+        "d": "Sat",
+        "planned": "Long"
+       },
+       {
+        "d": "Sun"
+       }
+      ]
+     },
+     "stats": [
+      {
+       "label": "Runs",
+       "value": "2 of 3"
+      },
+      {
+       "label": "Strength",
+       "value": "1 of 1"
+      },
+      {
+       "label": "Sports",
+       "value": "–",
+       "unit": "no target"
+      }
+     ]
+    },
+    "ringSub": "this week"
+   },
+   {
+    "icon": "flame",
+    "label": "Calories",
+    "value": 2588,
+    "target": 2500,
+    "last": {
+     "label": "Yesterday",
+     "value": "2,680",
+     "note": "~180 deficit",
+     "status": "ok"
+    },
+    "week": {
+     "label": "7 days",
+     "value": "2,590",
+     "note": "~90 deficit"
+    },
+    "detail": {
+     "viz": {
+      "type": "cal",
+      "rows": [
+       {
+        "label": "Yesterday",
+        "v": 2680,
+        "display": "2,680",
+        "main": true
+       },
+       {
+        "label": "7-day avg",
+        "v": 2588,
+        "display": "2,590"
+       },
+       {
+        "label": "Eaten, est.",
+        "lo": 2000,
+        "hi": 2500,
+        "display": "2,000–2,500"
+       }
+      ],
+      "aria": "Calories burned yesterday 2,680 and 2,590 a day over 7 days, against an estimated 2,000 to 2,500 eaten"
+     },
+     "stats": [
+      {
+       "label": "Gap yesterday",
+       "value": "~180",
+       "unit": "deficit"
+      },
+      {
+       "label": "Gap, 7 days",
+       "value": "~90",
+       "unit": "deficit a day"
+      },
+      {
+       "label": "Weight",
+       "value": "71–72",
+       "unit": "kg"
+      }
+     ]
+    },
+    "ringSub": "7 days",
+    "status": "ok"
+   }
+  ],
+  "goals": {
+   "events": [
+    {
+     "icon": "run",
+     "name": "10K race",
+     "when": "Jun '26"
+    },
+    {
+     "icon": "flag",
+     "name": "Half marathon",
+     "when": "Oct '26"
+    }
+   ],
+   "items": [
+    {
+     "icon": "moon",
+     "label": "Sleep",
+     "value": "7 h",
+     "unit": "a night"
+    },
+    {
+     "icon": "steps",
+     "label": "Steps",
+     "value": "8,000",
+     "unit": "a day"
+    },
+    {
+     "icon": "run",
+     "label": "Runs",
+     "value": "3",
+     "unit": "a week"
+    },
+    {
+     "icon": "dumbbell",
+     "label": "Strength",
+     "value": "1",
+     "unit": "a week"
+    },
+    {
+     "icon": "ball",
+     "label": "Sports",
+     "value": "No target",
+     "unit": ""
+    }
+   ]
+  }
+ },
+ "recovery": {
+  "verdict": {
+   "status": "ok",
+   "title": "Ready to train hard. Sleep is the drag.",
+   "note": "Garmin's score: heart readings are strong, sleep history holds it back",
+   "stats": [
+    {
+     "label": "Readiness",
+     "value": "78",
+     "unit": "High"
+    },
+    {
+     "label": "Recovered by",
+     "value": "Now",
+     "unit": "recovered"
+    },
+    {
+     "label": "Sleep owed",
+     "value": "2.6 h",
+     "unit": "7 nights"
+    }
+   ]
+  },
+  "tiles": [
+   {
+    "icon": "bed",
+    "label": "Sleep catch-up",
+    "status": "warn",
+    "statusLabel": "Behind",
+    "value": "2.6 h",
+    "vs": "short over 7 nights",
+    "viz": {
+     "type": "catchup",
+     "aria": "Catch-up plan: 1 hour extra tonight or tomorrow, 2 hours extra on Saturday, then 7 hours a night",
+     "parts": [
+      {
+       "span": [
+        "Thu",
+        "Fri"
+       ],
+       "v": "+1 h",
+       "note": "on one night"
+      },
+      {
+       "d": "Sat",
+       "v": "+2 h",
+       "note": "Nap + night",
+       "kind": "on"
+      },
+      {
+       "d": "Sun",
+       "v": "7 h",
+       "note": "Hold",
+       "kind": "off"
+      },
+      {
+       "span": [
+        "Mon",
+        "Tue",
+        "Wed"
+       ],
+       "v": "7 h",
+       "note": "a night"
+      }
+     ]
+    },
+    "do": [
+     "Sleep 8 h tonight"
+    ],
+    "more": {
+     "notes": [
+      {
+       "k": "Tonight",
+       "v": "In bed by 23:30 for an 8 h night"
+      },
+      {
+       "k": "Saturday",
+       "v": "Nap up to 90 min before 15:00, then a 7.5 h night"
+      },
+      {
+       "k": "Next week",
+       "v": "7 h a night keeps you level"
+      },
+      {
+       "k": "Why cap the nap",
+       "v": "Longer or later naps push your bedtime later"
+      }
+     ]
+    }
+   },
+   {
+    "icon": "clock",
+    "label": "Sleep window",
+    "status": "ok",
+    "statusLabel": "On time",
+    "value": "00:50 → 07:36",
+    "vs": "7-night average · target 00:30 → 08:00",
+    "viz": {
+     "type": "sleepwin",
+     "span": 720,
+     "target": [
+      150,
+      600
+     ],
+     "targetLabel": "Target 00:30 to 08:00",
+     "ticks": [
+      {
+       "m": 120,
+       "l": "00"
+      },
+      {
+       "m": 240,
+       "l": "02"
+      },
+      {
+       "m": 360,
+       "l": "04"
+      },
+      {
+       "m": 480,
+       "l": "06"
+      },
+      {
+       "m": 600,
+       "l": "08"
+      }
+     ],
+     "nights": [
+      {
+       "d": "Thu",
+       "bed": 155,
+       "wake": 580,
+       "h": "6.9",
+       "miss": true
+      },
+      {
+       "d": "Fri",
+       "bed": 140,
+       "wake": 595,
+       "h": "7.4"
+      },
+      {
+       "d": "Sat",
+       "bed": 190,
+       "wake": 590,
+       "h": "6.5",
+       "miss": true
+      },
+      {
+       "d": "Sun",
+       "bed": 225,
+       "wake": 570,
+       "h": "5.6",
+       "miss": true
+      },
+      {
+       "d": "Mon",
+       "bed": 185,
+       "wake": 560,
+       "h": "6.1",
+       "miss": true
+      },
+      {
+       "d": "Tue",
+       "bed": 125,
+       "wake": 575,
+       "h": "7.3"
+      },
+      {
+       "d": "Wed",
+       "bed": 168,
+       "wake": 564,
+       "h": "6.6",
+       "miss": true,
+       "last": true
+      }
+     ],
+     "aria": "Bedtime to wake time each night against a 00:30 to 08:00 target: Thu 00:35 to 07:40, Fri 00:20 to 07:55, Sat 01:10 to 07:50, Sun 01:45 to 07:30, Mon 01:05 to 07:20, Tue 00:05 to 07:35, Wed (last night) 00:48 to 07:24"
+    },
+    "do": [
+     "Lights out by 00:30 tonight",
+     "Or sleep in till 08:15"
+    ],
+    "more": {
+     "notes": [
+      {
+       "k": "Last night",
+       "v": "00:48 to 07:24, 6.6 h"
+      },
+      {
+       "k": "Latest this week",
+       "v": "Sunday night, 01:45"
+      }
+     ]
+    }
+   },
+   {
+    "icon": "pulse",
+    "label": "Body strain",
+    "status": "ok",
+    "statusLabel": "Low",
+    "line": "**Low strain.** Resting heart rate and HRV are both in line with usual, so this week's training has been absorbed.",
+    "pair": [
+     {
+      "icon": "ecg",
+      "label": "Resting heart rate",
+      "status": "ok",
+      "statusLabel": "Normal",
+      "value": "51",
+      "unit": "bpm",
+      "vs": "usual 52",
+      "spark": {
+       "values": [
+        53,
+        52,
+        54,
+        55,
+        53,
+        51,
+        51
+       ],
+       "label": "7 nights"
+      },
+      "viz": {
+       "type": "gauge",
+       "min": 35,
+       "max": 60,
+       "zone": [
+        48,
+        56
+       ],
+       "value": 51,
+       "aria": "Resting heart rate 51 bpm, inside the normal range of 48 to 56"
+      },
+      "text": "51 last night, 1 below your usual 52 and the lowest of the week, down from 55 on Sunday night. Nothing to flag.",
+      "caution": "It can spike after alcohol, a late heavy meal, short or broken sleep, a hard session, or an illness coming on."
+     },
+     {
+      "icon": "bars",
+      "label": "HRV (heart rate variability)",
+      "status": "ok",
+      "statusLabel": "Normal",
+      "value": "61",
+      "unit": "ms",
+      "vs": "usual 58",
+      "spark": {
+       "values": [
+        55,
+        57,
+        52,
+        49,
+        54,
+        60,
+        61
+       ],
+       "label": "7 nights"
+      },
+      "viz": {
+       "type": "gauge",
+       "min": 20,
+       "max": 70,
+       "zone": [
+        50,
+        66
+       ],
+       "value": 61,
+       "aria": "HRV 61 ms, inside the normal range of 50 to 66"
+      },
+      "text": "61 last night, 3 above your usual 58 and the highest of the week, up from 49 on Sunday night. Nothing to flag.",
+      "caution": "It can drop after alcohol, a late heavy meal, short or broken sleep, a hard session, illness or a stressful day."
+     }
+    ],
+    "do": [
+     "Clear to train hard"
+    ],
+    "more": true
+   }
+  ]
+ },
+ "run": {
+  "mileage": {
+   "status": "warn",
+   "value": 13.2,
+   "target": 20,
+   "actual": "13.2 km",
+   "of": "of 20 km this week",
+   "detail": {
+    "viz": {
+     "type": "cols",
+     "h": 84,
+     "target": 20,
+     "flagMiss": true,
+     "hitLabel": "20 km or more",
+     "missLabel": "Under 20 km",
+     "days": [
+      {
+       "d": "Feb",
+       "v": 18.4,
+       "label": "18"
+      },
+      {
+       "d": "",
+       "v": 22.1,
+       "label": "22"
+      },
+      {
+       "d": "Mar",
+       "v": 14.0,
+       "label": "14"
+      },
+      {
+       "d": "",
+       "v": 25.3,
+       "label": "25"
+      },
+      {
+       "d": "",
+       "v": 21.7,
+       "label": "22"
+      },
+      {
+       "d": "",
+       "v": 9.5,
+       "label": "10"
+      },
+      {
+       "d": "",
+       "v": 23.8,
+       "label": "24"
+      },
+      {
+       "d": "Apr",
+       "v": 27.2,
+       "label": "27"
+      },
+      {
+       "d": "",
+       "v": 20.4,
+       "label": "20"
+      },
+      {
+       "d": "",
+       "v": 16.9,
+       "label": "17"
+      },
+      {
+       "d": "",
+       "v": 24.6,
+       "label": "25"
+      },
+      {
+       "d": "May",
+       "v": 21.3,
+       "label": "21"
+      },
+      {
+       "d": "Now",
+       "v": 13.2,
+       "label": "13",
+       "cur": true
+      }
+     ]
+    },
+    "stats": [
+     {
+      "label": "3 months",
+      "value": "20.4",
+      "unit": "km a week"
+     },
+     {
+      "label": "Last 2 weeks",
+      "value": "22.3",
+      "unit": "km a week"
+     },
+     {
+      "label": "Week so far",
+      "value": "13.2",
+      "unit": "km"
+     }
+    ]
+   }
+  },
+  "effort": {
+   "parts": [
+    22,
+    48,
+    30
+   ],
+   "center": [
+    "30%",
+    "hard"
+   ],
+   "actual": "30% hard",
+   "of": "ideal 20% hard",
+   "detail": {
+    "viz": {
+     "type": "mix",
+     "rows": [
+      {
+       "label": "3 months",
+       "parts": [
+        18,
+        45,
+        37
+       ]
+      },
+      {
+       "label": "Last 2 weeks",
+       "parts": [
+        22,
+        48,
+        30
+       ]
+      },
+      {
+       "label": "Last run",
+       "parts": [
+        35,
+        52,
+        13
+       ]
+      }
+     ]
+    },
+    "do": "Next run: stay under 132 bpm"
+   }
+  },
+  "runs": {
+   "icon": "run",
+   "label": "This week's runs",
+   "value": "2 runs",
+   "viz": {
+    "type": "runs",
+    "done": [
+     {
+      "type": "Steady",
+      "day": "Mon 11",
+      "km": "6.2",
+      "time": "35:58",
+      "pace": "5:48",
+      "hr": "151"
+     },
+     {
+      "type": "Steady",
+      "day": "Wed 13",
+      "km": "7.0",
+      "time": "41:18",
+      "pace": "5:54",
+      "hr": "149"
+     }
+    ],
+    "todo": [
+     {
+      "type": "Long run",
+      "day": "Sat 16 · planned",
+      "km": "12.0",
+      "time": "–",
+      "pace": "–",
+      "hr": "–"
+     }
+    ]
+   }
+  },
+  "engine": {
+   "icon": "trend",
+   "label": "Run engine",
+   "delta": {
+    "dir": "up",
+    "text": "37 s faster"
+   },
+   "value": "6:05",
+   "unit": "/km",
+   "vs": "at 160 bpm · 6:42 in early December",
+   "viz": {
+    "type": "engine",
+    "span": 182,
+    "months": [
+     [
+      "Dec",
+      31
+     ],
+     [
+      "Jan",
+      31
+     ],
+     [
+      "Feb",
+      28
+     ],
+     [
+      "Mar",
+      31
+     ],
+     [
+      "Apr",
+      30
+     ],
+     [
+      "May",
+      31
+     ]
+    ],
+    "x": [
+     6.5,
+     20.5,
+     34.5,
+     48.5,
+     62.5,
+     76.5,
+     90.5,
+     104.5,
+     118.5,
+     132.5,
+     146.5,
+     160.5
+    ],
+    "values": [
+     402,
+     398,
+     405,
+     391,
+     388,
+     394,
+     381,
+     379,
+     384,
+     372,
+     368,
+     365
+    ],
+    "tips": [
+     "1 to 14 Dec",
+     "15 to 28 Dec",
+     "29 Dec to 11 Jan",
+     "12 to 25 Jan",
+     "26 Jan to 8 Feb",
+     "9 to 22 Feb",
+     "23 Feb to 8 Mar",
+     "9 to 22 Mar",
+     "23 Mar to 5 Apr",
+     "6 to 19 Apr",
+     "20 Apr to 3 May",
+     "4 to 17 May"
+    ],
+    "aria": "Pace at 160 bpm by 2-week block from December to May, from 6:42 per km in early December to 6:05 per km now. Mileage per 2-week block below: 28, 31, 23, 35, 39, 30, 42, 44, 37, 46, 43, 34 km",
+    "km": [
+     28.4,
+     31.0,
+     22.6,
+     35.2,
+     38.9,
+     30.1,
+     41.5,
+     44.0,
+     36.8,
+     45.9,
+     43.2,
+     34.5
+    ]
+   },
+   "do": [
+    "Add easy runs to keep it rising"
+   ]
+  }
+ },
+ "race": {
+  "plans": [
+   {
+    "dist": "5K",
+    "ref": [
+     [
+      "Usual",
+      "29:10",
+      "5:50"
+     ],
+     [
+      "Best",
+      "27:25",
+      "5:29"
+     ],
+     [
+      "Target",
+      "26:30",
+      "5:18"
+     ]
+    ],
+    "stages": [
+     {
+      "word": "Controlled start",
+      "part": "Km 1",
+      "km": 1,
+      "pace": "5:21–5:56",
+      "hr": "–",
+      "aim": "5:33"
+     },
+     {
+      "word": "Hold",
+      "part": "Km 2–4",
+      "km": 3,
+      "pace": "5:18–5:50",
+      "hr": "162–170",
+      "aim": "5:27"
+     },
+     {
+      "word": "Push",
+      "part": "Km 5",
+      "km": 1,
+      "pace": "5:11–5:41",
+      "hr": "170+",
+      "aim": "5:19"
+     }
+    ],
+    "aim": "27:10"
+   },
+   {
+    "dist": "10K",
+    "ref": [
+     [
+      "Usual",
+      "1:01:20",
+      "6:08"
+     ],
+     [
+      "Best",
+      "58:10",
+      "5:49"
+     ],
+     [
+      "Target",
+      "56:00",
+      "5:36"
+     ]
+    ],
+    "stages": [
+     {
+      "word": "Controlled start",
+      "part": "Km 1–2",
+      "km": 2,
+      "pace": "5:41–6:15",
+      "hr": "–",
+      "aim": "5:53"
+     },
+     {
+      "word": "Hold",
+      "part": "Km 3–6",
+      "km": 4,
+      "pace": "5:36–6:08",
+      "hr": "158–165",
+      "aim": "5:46"
+     },
+     {
+      "word": "Push",
+      "part": "Km 7–9",
+      "km": 3,
+      "pace": "5:31–6:02",
+      "hr": "165–170",
+      "aim": "5:40"
+     },
+     {
+      "word": "Finish strong",
+      "part": "Km 10",
+      "km": 1,
+      "pace": "5:21–5:55",
+      "hr": "170+",
+      "aim": "5:33"
+     }
+    ],
+    "aim": "57:20"
+   },
+   {
+    "dist": "21K",
+    "ref": [
+     [
+      "Usual",
+      "2:21:40",
+      "6:43"
+     ],
+     [
+      "Best",
+      "2:12:30",
+      "6:17"
+     ],
+     [
+      "Target",
+      "2:05:00",
+      "5:55"
+     ]
+    ],
+    "stages": [
+     {
+      "word": "Controlled start",
+      "part": "Km 1–3",
+      "km": 3,
+      "pace": "6:04–6:51",
+      "hr": "–",
+      "aim": "6:19"
+     },
+     {
+      "word": "Settle",
+      "part": "Km 4–10",
+      "km": 7,
+      "pace": "5:55–6:43",
+      "hr": "150–158",
+      "aim": "6:11"
+     },
+     {
+      "word": "Hold",
+      "part": "Km 11–16",
+      "km": 6,
+      "pace": "5:55–6:43",
+      "hr": "155–162",
+      "aim": "6:07"
+     },
+     {
+      "word": "Push",
+      "part": "Km 17–20",
+      "km": 4,
+      "pace": "5:49–6:36",
+      "hr": "160–166",
+      "aim": "6:04"
+     },
+     {
+      "word": "Finish strong",
+      "part": "Km 21",
+      "km": 1.1,
+      "pace": "5:39–6:26",
+      "hr": "166+",
+      "aim": "5:54"
+     }
+    ],
+    "aim": "2:09:30"
+   }
+  ]
+ }
+}
